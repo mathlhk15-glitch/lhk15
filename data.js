@@ -2013,6 +2013,51 @@ const resources = [
     "links": [{"label":"바로가기","url":"https://mathlhk15-glitch.github.io/gemini-prompts/","platform":"html"}]
   },
   {
+    "id": "ai-prompt-studio",
+    "icon": "🧩",
+    "title": "AI 프롬프트 작업실",
+    "section": "ai-learning",
+    "group": "tool",
+    "order": 0,
+    "description": "초보자도 쉽게 사용하는 AI 프롬프트 생성·조합·복사 도구. 18가지 기본 프롬프트, 즐겨찾기, 사용자 추가·편집 및 백업·복원 지원",
+    "tags": [
+      "AI",
+      "프롬프트",
+      "ChatGPT",
+      "Claude",
+      "Gemini",
+      "역질문",
+      "전문가 토론",
+      "팩트체크",
+      "교차검수",
+      "업무 자동화"
+    ],
+    "aliases": [
+      "프롬프트 작업실",
+      "프롬프트 생성기",
+      "마스터 프롬프트",
+      "ai-prompt-studio"
+    ],
+    "featured": false,
+    "isNew": true,
+    "updatedAt": "2026-11",
+    "updated": "2026-11-30",
+    "audience": [
+      "teacher",
+      "student",
+      "parent"
+    ],
+    "cohort": [],
+    "status": "active",
+    "links": [
+      {
+        "label": "사이트 바로가기",
+        "url": "https://mathlhk15-glitch.github.io/ai-prompt-studio/",
+        "platform": "html"
+      }
+    ]
+  },
+  {
     "id": "AI_Council_Room",
     "icon": "✨",
     "title": "AI 회의실 — 4개 AI 의견 비교",
