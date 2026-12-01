@@ -1309,6 +1309,49 @@ const resources = [
     "links": [{"label":"바로가기","url":"https://park-sanggeun-all.github.io/teacher-console-cases/","platform":"html"}]
   },
   {
+    "id": "byeolbit-library",
+    "icon": "🌟",
+    "title": "별빛 서가 — 진로 맞춤 추천도서와 교과세특 설계",
+    "section": "inquiry-research",
+    "group": "topic",
+    "order": 6,
+    "description": "계열·학과와 학년별 추천도서, 독서 연계 탐구주제 및 교과세특 예시를 제공. 공유 서가 활용 가능(새 추천은 API 키 등 환경 설정 필요).",
+    "tags": [
+      "진로독서",
+      "추천도서",
+      "학과별독서",
+      "탐구주제",
+      "교과세특",
+      "독서활동",
+      "알라딘",
+      "별빛서가"
+    ],
+    "by": "안병선(광덕고 진로진학상담교사)",
+    "featured": false,
+    "isNew": true,
+    "updatedAt": "2026-12",
+    "updated": "2026-12-01",
+    "audience": [
+      "teacher",
+      "student"
+    ],
+    "cohort": [],
+    "status": "active",
+    "aliases": [
+      "별빛 서가",
+      "독서 탐구",
+      "진로 맞춤 도서",
+      "byeolbit"
+    ],
+    "links": [
+      {
+        "label": "바로가기",
+        "url": "https://byeolbit-6yt.pages.dev/byeolbit/",
+        "platform": "html"
+      }
+    ]
+  },
+  {
     "id": "achievement-inquiry-2026",
     "icon": "🔖",
     "title": "성취기준에서 탐구로 — 2022 개정 성취기준별 질문·탐구 예시",
