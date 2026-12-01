@@ -2273,6 +2273,24 @@ const resources = [
     "links": [{"label":"바로가기","url":"https://mathlhk15-glitch.github.io/trips/","platform":"html"}]
   },
   {
+    "id": "lhk-22days-q8m4",
+    "icon": "📷",
+    "title": "우리, 함께였던 22일 (가족 앨범)",
+    "section": "personal",
+    "group": "travel",
+    "description": "포르투갈·스페인 4인 가족여행 사진 앨범 4권 — 가족 비밀번호로 열람",
+    "tags": ["가족여행","사진앨범","포르투갈","스페인","포르투","리스본","세비야","그라나다","마드리드","바르셀로나","가족 전용"],
+    "aliases": ["가족 유럽여행 앨범","22일 앨범"],
+    "featured": false,
+    "isNew": true,
+    "updatedAt": "2026-12",
+    "updated": "2026-12-01",
+    "audience": ["personal"],
+    "cohort": [],
+    "status": "active",
+    "links": [{"label":"바로가기","url":"https://mathlhk15-glitch.github.io/lhk-22days-q8m4/","platform":"html"}]
+  },
+  {
     "id": "autumn-flowers",
     "icon": "🌸",
     "title": "9월 말 경남 가을꽃 명소 10곳",
