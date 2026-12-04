@@ -2265,6 +2265,48 @@ const resources = [
     "links": [{"label":"GitHub 바로가기","url":"https://github.com/storytold/designcraft","platform":"github"}]
   },
   {
+    "id": "2027-danang-package-trip",
+    "icon": "✈️",
+    "title": "2027 다낭·호이안 패키지 여행 가이드",
+    "section": "personal",
+    "group": "travel",
+    "description": "2027년 1월 12~16일 다낭·호이안 노팁·노옵션 패키지 여행 일정, 공금·환전 계산기, ATM 안내, 공금 기록장, 준비물 및 체크리스트",
+    "tags": [
+      "다낭",
+      "호이안",
+      "베트남",
+      "여행",
+      "패키지",
+      "모두투어",
+      "트래블월렛",
+      "환전",
+      "공금",
+      "ATM",
+      "체크리스트"
+    ],
+    "aliases": [
+      "다낭 여행",
+      "베트남 여행",
+      "2027 다낭 패키지"
+    ],
+    "featured": false,
+    "isNew": true,
+    "updatedAt": "2026-12",
+    "updated": "2026-12-04",
+    "audience": [
+      "personal"
+    ],
+    "cohort": [],
+    "status": "active",
+    "links": [
+      {
+        "label": "바로가기",
+        "url": "https://mathlhk15-glitch.github.io/2027-danang-package-trip/",
+        "platform": "html"
+      }
+    ]
+  },
+  {
     "id": "europe-seasonal-life",
     "icon": "🌍",
     "title": "유럽 계절살이 실전 로드맵 — 도시·예산·솅겐",
