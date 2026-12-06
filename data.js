@@ -1732,6 +1732,25 @@ const resources = [
     "links": [{"label":"바로가기","url":"https://mathlhk15-glitch.github.io/study-record-guide/","platform":"html"}]
   },
   {
+    "id": "human-mind-museum",
+    "icon": "🖼️",
+    "title": "인간이라는 이상한 존재 — 마음의 미술관 120",
+    "section": "study",
+    "group": "study",
+    "order": 2,
+    "description": "심리학·행동경제학 120가지를 20개 전시실로 정리. 착각 퀴즈·동전 실험·공부법 연구실·결정 점검표·교과 연계 탐구 주제 수록",
+    "tags": ["심리학","행동경제학","인지 편향","확증 편향","손실 회피","시간 지각","공부법","인출 연습","메타인지","인지 왜곡","교양","탐구 주제"],
+    "aliases": ["마음의 미술관","인간이라는 이상한 존재","심리학 120","인지편향 모음","human-mind-museum","인간이 스스로를 속이는 방식"],
+    "featured": false,
+    "isNew": true,
+    "updatedAt": "2026-12",
+    "updated": "2026-12-06",
+    "audience": ["student", "parent", "teacher"],
+    "cohort": [],
+    "status": "active",
+    "links": [{"label":"바로가기","url":"https://mathlhk15-glitch.github.io/human-mind-museum/","platform":"html"}]
+  },
+  {
     "id": "free-learning-economy-hub",
     "icon": "📚",
     "title": "무료 자기계발·경제 공부 사이트 허브",
