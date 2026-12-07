@@ -50,6 +50,7 @@
     .empty { color:var(--ink-3); font-size:13.5px; padding:6px 0; }
     @media (max-width:680px) { .tracks, .cards { grid-template-columns:1fr; } h1 { font-size:19px; } }
   </style>
+  <script src="access-gate.js"></script>
 </head>
 <body>
   <header>
@@ -101,7 +102,7 @@
       const r = byId[id];
       if (!r) return `<li><span class="muted">${esc(label)}</span><span class="tag tag--soon">준비 중</span></li>`;
       if (r.status === 'maintenance') return `<li><span class="muted">${esc(label || r.title)}</span><span class="tag tag--maint">점검 중</span></li>`;
-      return `<li><a href="${esc(url(r))}" target="_blank" rel="noopener">${esc(label || r.title)}</a></li>`;
+      return `<li><a href="${esc(url(r))}" target="_blank" rel="noopener">${esc(label || r.title)}${r.passwordRequired ? " 🔑" : ""}</a></li>`;
     };
     const soon = (label, note) => `<li><span class="muted">${esc(label)}</span><span class="tag tag--soon">${esc(note)}</span></li>`;
     const TRACKS = {
@@ -123,7 +124,7 @@
 
     const card = r => r.status === 'maintenance'
       ? `<div class="card off" title="${esc(r.statusNote || '점검 중')}"><span class="card__icon">${esc(r.icon || '📄')}</span><div><div class="card__t">${esc(r.title)} <span class="tag tag--maint">점검 중</span></div><div class="card__d">${esc(r.statusNote || '')}</div></div></div>`
-      : `<a class="card" href="${esc(url(r))}" target="_blank" rel="noopener"><span class="card__icon">${esc(r.icon || '📄')}</span><div><div class="card__t">${esc(r.title)}</div><div class="card__d">${esc(r.description || '')}</div></div></a>`;
+      : `<a class="card" href="${esc(url(r))}" target="_blank" rel="noopener"><span class="card__icon">${esc(r.icon || '📄')}</span><div><div class="card__t">${esc(r.title)}${r.passwordRequired ? " 🔑" : ""}</div><div class="card__d">${esc(r.description || '')}</div></div></a>`;
     const grouped = list => {
       if (!list.length) return '<div class="empty">이 학년에 맞춘 자료가 아직 없습니다. 아래 공통 자료를 보세요.</div>';
       const bySec = {};

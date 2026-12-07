@@ -285,6 +285,7 @@
       .archive { scroll-margin-top:60px; }
     }
   </style>
+  <script src="access-gate.js"></script>
 </head>
 <body data-ws-page="home">
 
@@ -409,7 +410,7 @@
             <option value="recent">🕘 최근 본</option>
             <option value="external">🤝 외부 제작</option>
             <option value="ai">🤖 GPTs·Gemini</option>
-            <option value="maint">🔒 점검 중</option>
+            <option value="protected">🔑 비밀번호 필요</option>
             <option value="archive">🗄️ 지난 학년도 자료</option>
           </select>
           <select class="select" id="sortSelect" aria-label="정렬">
@@ -537,6 +538,7 @@
     function openResource(id, linkIdx = 0) {
       const r = byId[id]; if (!r || !r.links || !r.links[linkIdx]) return;
       if (isMaint(r)) { toast('🔒 ' + (r.statusNote || '점검 중인 자료입니다.')); return; }
+      if (!window.wsAuthorize(r.links[linkIdx].url)) return;
       store.set(RECENT_KEY, [id, ...getRecent().filter(x => x !== id)].slice(0, 10));
       window.open(r.links[linkIdx].url, '_blank', 'noopener,noreferrer');
       renderPins();
@@ -557,7 +559,7 @@
       if (state.sec !== 'all' && r.section !== state.sec) return false;
       if (!AUD_TEST[state.aud](r)) return false;
       if (state.view === 'archive' ? !isArchived(r) : isArchived(r)) return false;
-      if (state.view === 'maint' && !isMaint(r)) return false;
+      if (state.view === 'protected' && !r.passwordRequired) return false;
       if (state.view === 'featured' && !r.featured) return false;
       if (state.view === 'new' && !isNewOf(r)) return false;
       if (state.view === 'favorites' && !fav.has(r.id)) return false;
@@ -573,6 +575,7 @@
 
     function cardHtml(r, fav, hit) {
       const meta = [`<span class="m">${esc(r.updatedAt || '날짜 미상')}</span>`];
+      if (r.passwordRequired) meta.push('<span class="m">🔑 비밀번호 필요</span>');
       if (isMaint(r)) meta.push('<span class="m m--maint">🔒 점검 중</span>');
       if (r.featured) meta.push('<span class="m m--feat">추천</span>');
       if (isNewOf(r)) meta.push('<span class="m m--new">NEW</span>');
@@ -643,7 +646,7 @@
       nr.textContent = state.view === 'favorites' ? '즐겨찾기한 자료가 없습니다. 카드 오른쪽 위 ☆를 누르면 여기와 첫 화면에 모입니다.'
         : state.view === 'recent' ? '최근 본 자료가 없습니다.'
         : state.view === 'archive' ? '보관된 지난 학년도 자료가 아직 없습니다. data.js에서 status를 "archive"로 바꾸면 여기로 옮겨집니다.'
-        : state.view === 'maint' ? '점검 중인 자료가 없습니다.' : '찾는 자료가 없습니다. 다른 말이나 분류로 찾아보세요.';
+        : state.view === 'protected' ? '비밀번호가 필요한 자료가 없습니다.' : '찾는 자료가 없습니다. 다른 말이나 분류로 찾아보세요.';
       const shownKids = hideKids ? matched.reduce((n, r) => n + (kidsOf[r.id] || []).filter(k => AUD_TEST[state.aud](k) && !isArchived(k)).length, 0) : 0;
       $('resultCount').innerHTML = `<b>${matched.length}</b>개${shownKids ? ` (+관련 ${shownKids})` : ''} / 전체 ${resources.filter(visibleBase).length}개`;
       $('searchBox').classList.toggle('has-q', !!state.q);

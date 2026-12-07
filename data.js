@@ -262,8 +262,8 @@ const resources = [
     "updatedAt": "2026-10",
     "audience": ["teacher"],
     "cohort": [],
-    "status": "maintenance",
-    "statusNote": "정보 보호 점검 중입니다. 점검이 끝나면 다시 엽니다.",
+    "status": "active",
+    "passwordRequired": true,
     "aliases": ["검사결과","적성검사","인성검사"],
     "links": [{"label":"바로가기","url":"https://mathlhk15-glitch.github.io/2026gumsa-R/","platform":"html"}]
   },
@@ -570,8 +570,8 @@ const resources = [
     "updated": "2026-09-28",
     "audience": ["student","parent"],
     "cohort": ["2028"],
-    "status": "maintenance",
-    "statusNote": "정보 보호 점검 중입니다. 점검이 끝나면 다시 엽니다.",
+    "status": "active",
+    "passwordRequired": true,
     "aliases": ["내신 나침반","5등급 내신","학과 찾기"],
     "links": [{"label":"바로가기","url":"https://mathlhk15-glitch.github.io/grade5-compass/","platform":"html"}]
   },
@@ -646,8 +646,8 @@ const resources = [
     "updated": "2026-10-16",
     "audience": ["parent","teacher"],
     "cohort": [],
-    "status": "maintenance",
-    "statusNote": "정보 보호 점검 중입니다. 점검이 끝나면 다시 엽니다.",
+    "status": "active",
+    "passwordRequired": true,
     "aliases": ["대입나침반","선배 기록","입결"],
     "links": [{"label":"바로가기","url":"https://mathlhk15-glitch.github.io/daep-compass/","platform":"html"}]
   },
@@ -666,8 +666,8 @@ const resources = [
     "updated": "2026-07-15",
     "audience": ["student","parent","teacher"],
     "cohort": [],
-    "status": "maintenance",
-    "statusNote": "정보 보호 점검 중입니다. 점검이 끝나면 다시 엽니다.",
+    "status": "active",
+    "passwordRequired": true,
     "aliases": ["수시나침반","선배 입결","선배 합격"],
     "links": [{"label":"바로가기","url":"https://mathlhk15-glitch.github.io/gyeongil-admissions-compass/","platform":"html"}]
   },

@@ -15,7 +15,7 @@
 
   const MENU = [
     { key: 'home',       icon: '🏠',  label: '홈',       url: 'https://mathlhk15-glitch.github.io/lhk15/',               newTab: false },
-    { key: 'gumsa',      icon: '📊',  label: '검사결과', url: 'https://mathlhk15-glitch.github.io/2026gumsa-R/',          newTab: true, off: '정보 보호 점검 중' },  // 2026-11-16 점검 — 다시 열 때 off 삭제
+    { key: 'gumsa',      icon: '📊',  label: '검사결과', url: 'https://mathlhk15-glitch.github.io/2026gumsa-R/',          newTab: true },
     { key: 'susi',       icon: '📋',  label: '생기부분석',url: 'https://mathlhk15-glitch.github.io/susi/',                newTab: true  },
     { key: 'counseling', icon: '💬',  label: '상담관리', url: 'https://mathlhk15-glitch.github.io/jinlosangdam/',         newTab: true  },
     { key: 'report',     icon: '🧾',  label: '통합리포트',url: 'https://mathlhk15-glitch.github.io/lhk15/report.html',   newTab: false },
