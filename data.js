@@ -12,7 +12,7 @@
 //   audience: ["teacher"|"student"|"parent"|"personal"] — 기본 화면은 personal 제외, 대상 선택으로 거름
 //   cohort  : 대입 학년도 ["2027"] = 2024 입학(현 고3), ["2028"] = 2025 입학(현 고2), ["2030"] = 2027 입학 / [] = 학년 무관
 //   status  : "active" 운영 | "maintenance" 점검 중(statusNote에 사유, 카드가 열리지 않음) | "archive" 지난 학년도(기본 숨김)
-//   parent  : 대표 카드 id — 평소에는 대표 카드 안 '관련 도구'로 접히고, 검색할 때는 따로 보임
+//   모든 자료는 독립 카드로 표시 (하위 parent 묶음 사용하지 않음)
 //   aliases : 검색용 다른 이름   updated: 마지막 수정일(YYYY-MM-DD) — NEW 표시는 이 날짜로 30일 이내 자동 계산
 const SECTIONS = {
   "counsel": {
@@ -425,7 +425,6 @@ const resources = [
     "audience": ["teacher"],
     "cohort": ["2027","2028"],
     "status": "active",
-    "parent": "2028-admissions-guide",
     "links": [{"label":"바로가기","url":"https://mathlhk15-glitch.github.io/2028ipsi/","platform":"html"}]
   },
   {
@@ -445,7 +444,6 @@ const resources = [
     "audience": ["teacher"],
     "cohort": ["2027","2028"],
     "status": "active",
-    "parent": "2028-admissions-guide",
     "links": [{"label":"바로가기","url":"https://mathlhk15-glitch.github.io/college-admissions-2027-2028/","platform":"html"}]
   },
   {
@@ -561,7 +559,7 @@ const resources = [
     "title": "경일 내신·학과 진학 나침반 2028",
     "section": "admission-support",
     "group": "naesin",
-    "order": 2,
+    "order": 3,
     "description": "5등급 내신과 대학 입결·경일고 선배 사례 비교",
     "tags": ["5등급","내신","2028","학과검색","대학탐색","입결","경일사례"],
     "featured": true,
@@ -581,7 +579,7 @@ const resources = [
     "title": "5등급→9등급 환산·수시 지원대학 찾기",
     "section": "admission-support",
     "group": "naesin",
-    "order": 3,
+    "order": 2,
     "description": "현재 성적으로 지원 가능 대학 찾고, 목표 대학까지 필요한 성적 역산",
     "tags": ["5등급","9등급","등급환산","수시","지원가능대학","목표등급","입결","외부 제작"],
     "by": "김강석",
@@ -591,7 +589,6 @@ const resources = [
     "audience": ["student","parent","teacher"],
     "cohort": [],
     "status": "active",
-    "parent": "grade5-calc",
     "links": [{"label":"바로가기","url":"https://kangseok-hub.github.io/converter/","platform":"html"}]
   },
   {
@@ -610,7 +607,6 @@ const resources = [
     "audience": ["student","parent"],
     "cohort": [],
     "status": "active",
-    "parent": "grade5-calc",
     "links": [{"label":"바로가기","url":"중간고사 성적으로 9등급 환산.html","platform":"html"}]
   },
   {
@@ -725,7 +721,6 @@ const resources = [
     "audience": ["student","parent","teacher"],
     "cohort": ["2027"],
     "status": "active",
-    "parent": "jeongsi-2027-09",
     "links": [{"label":"바로가기","url":"https://mathlhk15-glitch.github.io/2026-bachi/","platform":"html"}]
   },
   {
@@ -744,7 +739,6 @@ const resources = [
     "audience": ["student","teacher"],
     "cohort": ["2027"],
     "status": "active",
-    "parent": "jeongsi-2027-09",
     "links": [{"label":"바로가기","url":"https://park-sanggeun-all.github.io/modu-baechipyo-2027/","platform":"html"}]
   },
   {
@@ -781,7 +775,6 @@ const resources = [
     "audience": ["teacher"],
     "cohort": ["2026"],
     "status": "active",
-    "parent": "2027-susi-rate",
     "links": [{"label":"바로가기","url":"https://mathlhk15-glitch.github.io/lhk15/2026-susi-competition-rate-tracker.html","platform":"html"}]
   },
   {
@@ -1607,7 +1600,6 @@ const resources = [
     "audience": ["teacher"],
     "cohort": [],
     "status": "active",
-    "parent": "action242",
     "links": [{"label":"바로가기","url":"https://fastidious-brigadeiros-07cdae.netlify.app/","platform":"html"}]
   },
   {
@@ -1681,7 +1673,6 @@ const resources = [
     "audience": ["student"],
     "cohort": [],
     "status": "active",
-    "parent": "interview-hub",
     "links": [{"label":"바로가기","url":"https://park-sanggeun-all.github.io/interview-coach/","platform":"html"}]
   },
   {
@@ -1699,7 +1690,6 @@ const resources = [
     "audience": ["student","teacher"],
     "cohort": [],
     "status": "active",
-    "parent": "interview-hub",
     "links": [{"label":"GPTs로 열기","url":"https://chatgpt.com/g/g-69dc98128764819197bf1ddbc92b4e47-saenggibu-giban-myeonjeob-jaryo-saengseong","platform":"gpt"},{"label":"Gemini로 열기","url":"https://gemini.google.com/gem/1GMiZ4pV5Rbmoc2s3puoYkJiI_OT53bRh?usp=sharing","platform":"gemini"}]
   },
   {

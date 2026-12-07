@@ -579,7 +579,7 @@
       if (isMaint(r)) meta.push('<span class="m m--maint">🔒 점검 중</span>');
       if (r.featured) meta.push('<span class="m m--feat">추천</span>');
       if (isNewOf(r)) meta.push('<span class="m m--new">NEW</span>');
-      if (r.by) meta.push(`<span class="m m--by">외부 · ${esc(r.by)}</span>`);
+      if (r.by) meta.push(`<span class="m m--by">외부 제작 · ${esc(r.by)}</span>`);
       const ai = [...new Set((r.links || []).map(l => AI_PLATFORMS[l.platform]).filter(Boolean))];
       if (ai.length) meta.push(`<span class="m m--ai">${esc(ai.join('·'))}</span>`);
       const extra = (r.links || []).length > 1
