@@ -1442,6 +1442,85 @@ const resources = [
     "links": [{"label":"바로가기","url":"https://mathlhk15-glitch.github.io/good-school-record/","platform":"html"}]
   },
   {
+    "id": "2026-record-guide",
+    "icon": "🛡️",
+    "title": "2026 학생부 기재 길라잡이",
+    "section": "student-growth",
+    "group": "seteuk",
+    "order": -2,
+    "description": "교육부 2026 기재요령과 본교 기준을 검색하고 기재 유의 표현·글자 수·마감 사항을 점검하는 교원용 안내서",
+    "tags": [
+      "학생부",
+      "기재요령",
+      "기재금지",
+      "나이스",
+      "본교 기준",
+      "교원연수"
+    ],
+    "featured": false,
+    "isNew": true,
+    "updatedAt": "2026-12",
+    "updated": "2026-12-07",
+    "audience": [
+      "teacher"
+    ],
+    "cohort": [],
+    "status": "active",
+    "aliases": [
+      "생기부 기재",
+      "어떻게 적는가",
+      "학생부 규정"
+    ],
+    "links": [
+      {
+        "label": "바로가기",
+        "url": "https://mathlhk15-glitch.github.io/2026-record-guide/",
+        "platform": "html"
+      }
+    ]
+  },
+  {
+    "id": "2026-record-workshop",
+    "icon": "📝",
+    "title": "경일 기록 공방 — 학생부 기록 역량 실전 길라잡이",
+    "section": "student-growth",
+    "group": "seteuk",
+    "order": -1,
+    "description": "초임·신규교사를 위한 수업 관찰, 근거 수집, 세특·창체·행발 비교 사례, 기록 연습 및 자기점검 도구",
+    "tags": [
+      "학생부",
+      "세특",
+      "관찰",
+      "기록 역량",
+      "신규교사",
+      "교원연수",
+      "창체",
+      "행발"
+    ],
+    "featured": false,
+    "isNew": true,
+    "updatedAt": "2026-12",
+    "updated": "2026-12-07",
+    "audience": [
+      "teacher"
+    ],
+    "cohort": [],
+    "status": "active",
+    "aliases": [
+      "기록 공방",
+      "무엇을 적는가",
+      "세특 작성법",
+      "사립학교 신규교사"
+    ],
+    "links": [
+      {
+        "label": "바로가기",
+        "url": "https://mathlhk15-glitch.github.io/2026-record-workshop/",
+        "platform": "html"
+      }
+    ]
+  },
+  {
     "id": "action242",
     "icon": "🧩",
     "title": "학생 실제수행기반 행동서술 242선 — 검색·문장화 도구",
