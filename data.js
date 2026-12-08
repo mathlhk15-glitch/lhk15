@@ -138,6 +138,45 @@ const SECTIONS = {
 
 const resources = [
   {
+    "id": "2026-gyeongil-festival",
+    "icon": "🎉",
+    "title": "2026 창원경일고 학교축제 — 학급별 부스 안내",
+    "section": "staff-training",
+    "group": "pr",
+    "order": 5,
+    "description": "12월 18일(금) 09:00~12:00, 1~3층 14개 학급 부스 소개 및 교실 배치도",
+    "tags": [
+      "창원경일고",
+      "학교축제",
+      "부스",
+      "배치도",
+      "학교 행사",
+      "2026"
+    ],
+    "aliases": [
+      "경일고 축제",
+      "축제 안내",
+      "부스 안내"
+    ],
+    "featured": false,
+    "updatedAt": "2026-12",
+    "updated": "2026-12-08",
+    "audience": [
+      "student",
+      "parent",
+      "teacher"
+    ],
+    "cohort": [],
+    "status": "active",
+    "links": [
+      {
+        "label": "사이트 바로가기",
+        "url": "https://mathlhk15-glitch.github.io/2026-gyeongil-festival/",
+        "platform": "html"
+      }
+    ]
+  },
+  {
     "id": "gyeongil-career-route",
     "icon": "🚉",
     "title": "꿈까지 가는 노선도 — 진로·진학 정보 길잡이",
