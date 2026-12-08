@@ -668,6 +668,53 @@ const resources = [
     "links": [{"label":"바로가기","url":"https://mathlhk15-glitch.github.io/gyeongil-admissions-compass/","platform":"html"}]
   },
   {
+    "id": "2027-jungsi-explorer",
+    "icon": "🎯",
+    "title": "2027 창원경일고 정시 입결 탐색기",
+    "section": "admission-support",
+    "group": "jeongsi",
+    "order": -1,
+    "description": "2023~2026학년도 정시 입결을 바탕으로 수능 백분위·희망 지역·학과 검색, 4개년 입결 비교 및 가·나·다군 상담 준비",
+    "tags": [
+      "2027",
+      "정시",
+      "수능",
+      "백분위",
+      "입결",
+      "70%컷",
+      "대학검색",
+      "학과검색",
+      "가나다군",
+      "상담"
+    ],
+    "featured": true,
+    "isNew": true,
+    "updatedAt": "2026-12",
+    "updated": "2026-12-08",
+    "audience": [
+      "student",
+      "parent",
+      "teacher"
+    ],
+    "cohort": [
+      "2027"
+    ],
+    "status": "active",
+    "aliases": [
+      "정시 입결 탐색기",
+      "수능 성적 검색",
+      "정시 지원 후보",
+      "정시나침반"
+    ],
+    "links": [
+      {
+        "label": "바로가기",
+        "url": "https://mathlhk15-glitch.github.io/2027-jungsi-explorer/",
+        "platform": "html"
+      }
+    ]
+  },
+  {
     "id": "jeongsi-2026-10",
     "icon": "🎯",
     "title": "2026년 10월 학평 대학까지 몇 점?",
