@@ -1561,6 +1561,43 @@ const resources = [
     ]
   },
   {
+    "id": "ludus-2026-save",
+    "icon": "🎮",
+    "title": "2026 루드스 동아리 활동 기록",
+    "section": "student-growth",
+    "group": "seteuk",
+    "order": 0,
+    "description": "루드스 게임 제작 동아리 활동 기록 및 성장 자료 바로가기",
+    "tags": [
+      "루드스",
+      "동아리",
+      "게임 제작",
+      "학생부",
+      "특기사항",
+      "성장 피드백"
+    ],
+    "featured": false,
+    "isNew": true,
+    "updatedAt": "2026-12",
+    "updated": "2026-12-08",
+    "audience": [
+      "teacher"
+    ],
+    "cohort": [],
+    "status": "active",
+    "aliases": [
+      "ludus",
+      "루드스 활동 기록"
+    ],
+    "links": [
+      {
+        "label": "바로가기",
+        "url": "https://mathlhk15-glitch.github.io/ludus-2026-save/",
+        "platform": "html"
+      }
+    ]
+  },
+  {
     "id": "action242",
     "icon": "🧩",
     "title": "학생 실제수행기반 행동서술 242선 — 검색·문장화 도구",
