@@ -1961,6 +1961,25 @@ const resources = [
     "links": [{"label":"바로가기","url":"https://mathlhk15-glitch.github.io/free_learning_economy_hub/","platform":"html"}]
   },
   {
+    "id": "internet-playground-36",
+    "icon": "🎡",
+    "title": "인터넷 놀이터 36 — 유튜브 말고, 오늘은 어디로?",
+    "section": "study",
+    "group": "study",
+    "order": 4,
+    "description": "설치 없이 쓰는 무료 웹사이트 36곳을 세계여행·우주·역사·놀이·지식·휴식 6테마로 소개. 검증 메모·탐구 질문, 무작위 추천, 방문 도장",
+    "tags": ["무료 사이트","웹 탐험","세계여행","우주","역사","지식","휴식","탐구 질문","교양","스마트폰 대체 활동"],
+    "aliases": ["인터넷 놀이터","인터넷 놀이터 36","internet-playground-36","유튜브 말고","무료 웹사이트 36"],
+    "featured": false,
+    "isNew": true,
+    "updatedAt": "2026-12",
+    "updated": "2026-12-10",
+    "audience": ["student", "parent", "teacher"],
+    "cohort": [],
+    "status": "active",
+    "links": [{"label":"바로가기","url":"https://mathlhk15-glitch.github.io/internet-playground-36/","platform":"html"}]
+  },
+  {
     "id": "korea-independence-movement",
     "icon": "🇰🇷",
     "title": "한국의 광복은 왜 독립운동의 결과라고 배우는가",
@@ -2310,6 +2329,25 @@ const resources = [
         "platform": "html"
       }
     ]
+  },
+  {
+    "id": "my-ai-workroom",
+    "icon": "🛠️",
+    "title": "나의 AI 작업실 — 누르고, 복사하고, 붙여넣기",
+    "section": "ai-learning",
+    "group": "tool",
+    "order": 0,
+    "description": "작업을 고르고 명령어를 조합해 한 번에 복사, ChatGPT·Claude·Gemini에 붙여넣기. 즐겨찾기 저장·프롬프트 자료실 제공",
+    "tags": ["AI","프롬프트","ChatGPT","Claude","Gemini","명령어 조합","복사","즐겨찾기","프롬프트 자료실"],
+    "aliases": ["나의 AI 작업실","AI 작업실","my-ai-workroom","누르고 복사하고 붙여넣기"],
+    "featured": false,
+    "isNew": true,
+    "updatedAt": "2026-12",
+    "updated": "2026-12-10",
+    "audience": ["teacher", "student", "parent"],
+    "cohort": [],
+    "status": "active",
+    "links": [{"label":"바로가기","url":"https://mathlhk15-glitch.github.io/my-ai-workroom/","platform":"html"}]
   },
   {
     "id": "AI_Council_Room",
