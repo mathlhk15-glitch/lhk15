@@ -138,6 +138,83 @@ const SECTIONS = {
 
 const resources = [
   {
+    "id": "subject-guide-v21",
+    "icon": "🧭",
+    "title": "2022 개정 교육과정 선택과목 가이드 v2.1",
+    "section": "curriculum",
+    "group": "flow",
+    "order": 5,
+    "description": "285개 학과 추천과목, 대학별 권장과목, 수강 계획 및 학점 점검. 예시 편성표는 실제 학교 편성표로 교체하여 활용.",
+    "tags": [
+      "선택과목",
+      "고교학점제",
+      "교육과정",
+      "권장과목",
+      "학업설계"
+    ],
+    "aliases": [
+      "과목 가이드",
+      "수강 설계",
+      "subject_guide"
+    ],
+    "featured": false,
+    "updatedAt": "2026-12",
+    "updated": "2026-12-10",
+    "audience": [
+      "student",
+      "parent",
+      "teacher"
+    ],
+    "cohort": [],
+    "status": "active",
+    "links": [
+      {
+        "label": "바로가기",
+        "url": "https://mathlhk15-glitch.github.io/subject_guide/",
+        "platform": "html"
+      }
+    ]
+  },
+  {
+    "id": "subject-books-196",
+    "icon": "📖",
+    "title": "교과에서 꺼낸 196권의 책 — 교과 연계 전공 추천 도서",
+    "section": "inquiry-research",
+    "group": "topic",
+    "order": 7,
+    "description": "내일교육 선정 교과 연계 전공 추천 도서 196권을 교과·전공·키워드로 검색하고 독서와 탐구에 활용하는 자료.",
+    "tags": [
+      "추천도서",
+      "진로독서",
+      "교과연계",
+      "전공",
+      "탐구",
+      "내일교육"
+    ],
+    "aliases": [
+      "196권",
+      "교과 연계 적합서",
+      "subject-books-196"
+    ],
+    "featured": false,
+    "updatedAt": "2026-12",
+    "updated": "2026-12-10",
+    "audience": [
+      "student",
+      "parent",
+      "teacher"
+    ],
+    "cohort": [],
+    "status": "active",
+    "links": [
+      {
+        "label": "바로가기",
+        "url": "https://mathlhk15-glitch.github.io/subject-books-196/",
+        "platform": "html"
+      }
+    ]
+  },
+  {
     "id": "2026-gyeongil-festival",
     "icon": "🎉",
     "title": "2026 창원경일고 학교축제 — 학급별 부스 안내",
