@@ -231,6 +231,25 @@ const resources = [
     ]
   },
   {
+    "id": "2027-csat-data-center",
+    "icon": "🛰️",
+    "title": "2027 수능 데이터센터 — 내 점수 전국 위치",
+    "section": "admission-support",
+    "group": "jeongsi",
+    "order": 0,
+    "description": "평가원 채점 결과 도수분포로 표준점수별 전국 석차 범위·상위%·동점 인원, 전 과목 등급컷과 분포 비교",
+    "tags": ["2027","수능","채점결과","실채점","등급컷","표준점수","백분위","도수분포","전국 석차","정시"],
+    "aliases": ["수능 데이터센터","csat-data-center","실채점 등급컷","내 점수 전국 위치"],
+    "featured": true,
+    "isNew": true,
+    "updatedAt": "2026-12",
+    "updated": "2026-12-10",
+    "audience": ["teacher","student","parent"],
+    "cohort": ["2027"],
+    "status": "active",
+    "links": [{"label":"바로가기","url":"https://mathlhk15-glitch.github.io/2027-csat-data-center/","platform":"html"}]
+  },
+  {
     "id": "2027-suneung-cut",
     "icon": "📊",
     "title": "2027학년도 수능 가채점 등급컷 조회",
@@ -1852,6 +1871,25 @@ const resources = [
     "links": [{"label":"바로가기","url":"https://mathlhk15-glitch.github.io/final-2027-korean/","platform":"html"}]
   },
   {
+    "id": "2027-suneung-data-strategy",
+    "icon": "📈",
+    "title": "숫자가 말하는 고3 공부법 — 2027 수능 데이터 리포트",
+    "section": "study",
+    "group": "csat",
+    "order": 0,
+    "description": "2027 수능 채점 결과로 정리한 예비 고3 학습 전략 12가지, 수능최저 등급합 시뮬레이터, 겨울방학 7일 계획",
+    "tags": ["2027","2028 수능","예비 고3","수능 데이터","학습전략","수능최저","겨울방학","자기점검"],
+    "aliases": ["수능 데이터 리포트","고3 공부법","2027_suneung_data_strategy"],
+    "featured": false,
+    "isNew": true,
+    "updatedAt": "2026-12",
+    "updated": "2026-12-10",
+    "audience": ["student","parent","teacher"],
+    "cohort": ["2028"],
+    "status": "active",
+    "links": [{"label":"바로가기","url":"https://mathlhk15-glitch.github.io/2027_suneung_data_strategy/","platform":"html"}]
+  },
+  {
     "id": "2027-csat-final-guide",
     "icon": "🎯",
     "title": "2027 수능 마무리 수험전략 가이드",
@@ -3152,6 +3190,24 @@ const resources = [
     "cohort": [],
     "status": "active",
     "links": [{"label":"바로가기","url":"https://mathlhk15-glitch.github.io/family_death_inheritance_guide_2026/","platform":"html"}]
+  },
+  {
+    "id": "transfer-tax-checklist",
+    "icon": "🧾",
+    "title": "우리 부부 양도소득세 실행 장부",
+    "section": "personal",
+    "group": "family",
+    "description": "2026년 귀속 아파트 양도세 계산·홈택스 입력값·신고 납부 일정과 납부 기록 체크",
+    "tags": ["양도소득세","양도세","홈택스","세금","신고","가족"],
+    "aliases": ["양도세 장부","양도세 체크리스트","transfer_tax_checklist"],
+    "featured": false,
+    "isNew": true,
+    "updatedAt": "2026-12",
+    "updated": "2026-12-10",
+    "audience": ["personal"],
+    "cohort": [],
+    "status": "active",
+    "links": [{"label":"바로가기","url":"https://mathlhk15-glitch.github.io/transfer_tax_checklist/","platform":"html"}]
   },
   {
     "id": "family-cash-gift-tax-guide-2026",
