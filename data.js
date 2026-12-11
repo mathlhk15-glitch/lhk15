@@ -3167,6 +3167,36 @@ const resources = [
     "links": [{"label":"바로가기","url":"https://mathlhk15-glitch.github.io/orchid-guide/","platform":"html"}]
   },
   {
+    "id": "segreto-kitchen",
+    "icon": "🍳",
+    "title": "세그레토 주방 노트",
+    "section": "personal",
+    "group": "food",
+    "description": "다양한 요리 레시피와 조리법을 모아 보는 개인 요리책",
+    "tags": [
+      "요리",
+      "레시피",
+      "조리법",
+      "집밥"
+    ],
+    "featured": false,
+    "isNew": true,
+    "updatedAt": "2026-12",
+    "updated": "2026-12-11",
+    "audience": [
+      "personal"
+    ],
+    "cohort": [],
+    "status": "active",
+    "links": [
+      {
+        "label": "바로가기",
+        "url": "https://mathlhk15-glitch.github.io/segreto-kitchen/",
+        "platform": "html"
+      }
+    ]
+  },
+  {
     "id": "sauce-recipes",
     "icon": "🧂",
     "title": "소스·양념 레시피 34종",
