@@ -490,6 +490,51 @@ const resources = [
     "links": [{"label":"바로가기","url":"https://mathlhk15-glitch.github.io/gyeongil-parent-test","platform":"html"}]
   },
   {
+    "id": "gyeongil-2028",
+    "icon": "🎓",
+    "title": "2028 대입 첫걸음 — 학생·학부모 핵심 안내",
+    "section": "admission-core",
+    "group": "change",
+    "order": 0.5,
+    "description": "2028 대입 시행계획 핵심 안내: 내신 5등급제 대학별 환산, 수능최저·통합형 수능, 부울경 진학 전략과 예비 고3 준비",
+    "tags": [
+      "2028",
+      "대입",
+      "고2",
+      "학부모",
+      "내신 5등급제",
+      "수능최저",
+      "통합형 수능",
+      "부울경",
+      "인포그래픽"
+    ],
+    "featured": false,
+    "isNew": true,
+    "updatedAt": "2026-12",
+    "updated": "2026-12-11",
+    "audience": [
+      "student",
+      "parent",
+      "teacher"
+    ],
+    "cohort": [
+      "2028"
+    ],
+    "status": "active",
+    "aliases": [
+      "2028 대입 첫걸음",
+      "고2 대입 안내",
+      "경일 2028"
+    ],
+    "links": [
+      {
+        "label": "바로가기",
+        "url": "https://mathlhk15-glitch.github.io/gyeongil-2028/",
+        "platform": "html"
+      }
+    ]
+  },
+  {
     "id": "2028-admissions-guide",
     "icon": "🎓",
     "title": "2028 대입 길잡이 — 29개 대학 전형 비교",
