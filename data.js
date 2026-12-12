@@ -3499,6 +3499,51 @@ const resources = [
     "links": [{"label":"바로가기","url":"breakfast_soup.html","platform":"html"}]
   },
   {
+    "id": "hidden-money",
+    "icon": "💰",
+    "title": "숨은 돈 보관소 — 환급금·지원금 찾기",
+    "section": "personal",
+    "group": "family",
+    "order": 1,
+    "description": "공식 서비스 25개에서 휴면예금·카드포인트·보험금·세금·통신비 환급금과 정부지원금을 직접 확인하고, 맞춤 추천과 점검표로 관리",
+    "tags": [
+      "숨은 돈",
+      "환급금",
+      "휴면예금",
+      "카드포인트",
+      "보험금",
+      "국세",
+      "지방세",
+      "자동차 채권",
+      "통신비",
+      "정부지원금",
+      "재테크"
+    ],
+    "aliases": [
+      "숨은 돈 찾기",
+      "잠자는 돈",
+      "hidden-money",
+      "환급금 조회",
+      "보조금24"
+    ],
+    "featured": false,
+    "isNew": true,
+    "updatedAt": "2026-12",
+    "updated": "2026-12-12",
+    "audience": [
+      "personal"
+    ],
+    "cohort": [],
+    "status": "active",
+    "links": [
+      {
+        "label": "바로가기",
+        "url": "https://mathlhk15-glitch.github.io/hidden-money/",
+        "platform": "html"
+      }
+    ]
+  },
+  {
     "id": "ai-investment-compass",
     "icon": "🧭",
     "title": "뀨의 AI 투자 나침반 — 초보 투자 관리",
