@@ -138,6 +138,43 @@ const SECTIONS = {
 
 const resources = [
   {
+    "id": "parkhs-ib-korean",
+    "icon": "📖",
+    "title": "IB 국어 자료",
+    "section": "study",
+    "group": "study",
+    "description": "국제 바칼로레아(IB) 국어 관련 자료를 살펴볼 수 있는 외부 사이트입니다.",
+    "tags": [
+      "IB",
+      "국어",
+      "국제 바칼로레아",
+      "외부 제작"
+    ],
+    "aliases": [
+      "IB국어",
+      "국제바칼로레아",
+      "parkhs"
+    ],
+    "by": "parkhs.pages.dev",
+    "featured": false,
+    "isNew": true,
+    "updated": "2026-12-12",
+    "updatedAt": "2026-12",
+    "audience": [
+      "teacher",
+      "student"
+    ],
+    "cohort": [],
+    "status": "active",
+    "links": [
+      {
+        "label": "바로가기",
+        "url": "https://parkhs.pages.dev/",
+        "platform": "html"
+      }
+    ]
+  },
+  {
     "id": "subject-guide-v21",
     "icon": "🧭",
     "title": "2022 개정 교육과정 선택과목 가이드 v2.1",
