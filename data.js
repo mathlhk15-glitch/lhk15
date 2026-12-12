@@ -120,6 +120,13 @@ const SECTIONS = {
     "desc": "ArtCraft 오픈소스 프로그램 7종: 공식 안내·GitHub 저장소 (개발 초기, 배포 상태 확인 필요)",
     "groups": []
   },
+  "imhogo-consulting": {
+    "label": "🏫 2026년 12월 14·15일 김해임호고 2학년 컨설팅",
+    "desc": "김해임호고등학교 2학년 학생별 진로진학 상담보고서 바로가기",
+    "groups": [
+      {"id":"student-report","label":"학생별 상담보고서"}
+    ]
+  },
   "personal": {
     "label": "🧺 생활·개인 자료",
     "desc": "입시·학교 업무와 별개로 만든 생활·취미 자료",
@@ -137,6 +144,132 @@ const SECTIONS = {
 };
 
 const resources = [
+  {
+    "id": "imhogo-2026-01-yoondh",
+    "icon": "🧑‍🎓",
+    "title": "윤대한 — 진로진학 상담보고서",
+    "section": "imhogo-consulting",
+    "group": "student-report",
+    "order": 1,
+    "description": "2026년 12월 14·15일 김해임호고등학교 2학년 컨설팅용 윤대한 학생 상담보고서입니다.",
+    "tags": ["김해임호고", "2학년", "상담보고서", "진로진학", "윤대한"],
+    "aliases": ["임호고 윤대한", "윤대한 상담", "imho1"],
+    "featured": false,
+    "isNew": true,
+    "updated": "2026-12-12",
+    "updatedAt": "2026-12",
+    "audience": ["student", "parent", "teacher"],
+    "cohort": ["2028"],
+    "status": "active",
+    "links": [
+      {"label": "바로가기", "url": "https://mathlhk15-glitch.github.io/2026-imhogo1/", "platform": "html"}
+    ]
+  },
+  {
+    "id": "imhogo-2026-02-baekis",
+    "icon": "🧑‍🎓",
+    "title": "백인수 — 진로진학 상담보고서",
+    "section": "imhogo-consulting",
+    "group": "student-report",
+    "order": 2,
+    "description": "2026년 12월 14·15일 김해임호고등학교 2학년 컨설팅용 백인수 학생 상담보고서입니다.",
+    "tags": ["김해임호고", "2학년", "상담보고서", "진로진학", "백인수"],
+    "aliases": ["임호고 백인수", "백인수 상담", "imho2"],
+    "featured": false,
+    "isNew": true,
+    "updated": "2026-12-12",
+    "updatedAt": "2026-12",
+    "audience": ["student", "parent", "teacher"],
+    "cohort": ["2028"],
+    "status": "active",
+    "links": [
+      {"label": "바로가기", "url": "https://mathlhk15-glitch.github.io/2026-imhogo2", "platform": "html"}
+    ]
+  },
+  {
+    "id": "imhogo-2026-03-yeyj",
+    "icon": "🧑‍🎓",
+    "title": "유예준 — 진로진학 상담보고서",
+    "section": "imhogo-consulting",
+    "group": "student-report",
+    "order": 3,
+    "description": "2026년 12월 14·15일 김해임호고등학교 2학년 컨설팅용 유예준 학생 상담보고서입니다.",
+    "tags": ["김해임호고", "2학년", "상담보고서", "진로진학", "유예준"],
+    "aliases": ["임호고 유예준", "유예준 상담", "imho3"],
+    "featured": false,
+    "isNew": true,
+    "updated": "2026-12-12",
+    "updatedAt": "2026-12",
+    "audience": ["student", "parent", "teacher"],
+    "cohort": ["2028"],
+    "status": "active",
+    "links": [
+      {"label": "바로가기", "url": "https://mathlhk15-glitch.github.io/2026-imhogo3", "platform": "html"}
+    ]
+  },
+  {
+    "id": "imhogo-2026-04-baesh",
+    "icon": "🧑‍🎓",
+    "title": "배서현 — 진로진학 상담보고서",
+    "section": "imhogo-consulting",
+    "group": "student-report",
+    "order": 4,
+    "description": "2026년 12월 14·15일 김해임호고등학교 2학년 컨설팅용 배서현 학생 상담보고서입니다.",
+    "tags": ["김해임호고", "2학년", "상담보고서", "진로진학", "배서현"],
+    "aliases": ["임호고 배서현", "배서현 상담", "imho4"],
+    "featured": false,
+    "isNew": true,
+    "updated": "2026-12-12",
+    "updatedAt": "2026-12",
+    "audience": ["student", "parent", "teacher"],
+    "cohort": ["2028"],
+    "status": "active",
+    "links": [
+      {"label": "바로가기", "url": "https://mathlhk15-glitch.github.io/2026-imhogo4", "platform": "html"}
+    ]
+  },
+  {
+    "id": "imhogo-2026-05-parksw",
+    "icon": "🧑‍🎓",
+    "title": "박신우 — 진로진학 상담보고서",
+    "section": "imhogo-consulting",
+    "group": "student-report",
+    "order": 5,
+    "description": "2026년 12월 14·15일 김해임호고등학교 2학년 컨설팅용 박신우 학생 상담보고서입니다.",
+    "tags": ["김해임호고", "2학년", "상담보고서", "진로진학", "박신우"],
+    "aliases": ["임호고 박신우", "박신우 상담", "imho5"],
+    "featured": false,
+    "isNew": true,
+    "updated": "2026-12-12",
+    "updatedAt": "2026-12",
+    "audience": ["student", "parent", "teacher"],
+    "cohort": ["2028"],
+    "status": "active",
+    "links": [
+      {"label": "바로가기", "url": "https://mathlhk15-glitch.github.io/2026-imhogo5", "platform": "html"}
+    ]
+  },
+  {
+    "id": "imhogo-2026-06-kimjh",
+    "icon": "🧑‍🎓",
+    "title": "김지호 — 진로진학 상담보고서",
+    "section": "imhogo-consulting",
+    "group": "student-report",
+    "order": 6,
+    "description": "2026년 12월 14·15일 김해임호고등학교 2학년 컨설팅용 김지호 학생 상담보고서입니다.",
+    "tags": ["김해임호고", "2학년", "상담보고서", "진로진학", "김지호"],
+    "aliases": ["임호고 김지호", "김지호 상담", "imho6"],
+    "featured": false,
+    "isNew": true,
+    "updated": "2026-12-12",
+    "updatedAt": "2026-12",
+    "audience": ["student", "parent", "teacher"],
+    "cohort": ["2028"],
+    "status": "active",
+    "links": [
+      {"label": "바로가기", "url": "https://mathlhk15-glitch.github.io/2026-imhogo6", "platform": "html"}
+    ]
+  },
   {
     "id": "parkhs-ib-korean",
     "icon": "📖",
