@@ -308,6 +308,25 @@ const resources = [
     ]
   },
   {
+    "id": "2027-jeongsi-guide",
+    "icon": "🧭",
+    "title": "2027 정시 가이드",
+    "section": "admission-support",
+    "group": "jeongsi",
+    "order": -2,
+    "description": "2027학년도 정시모집 지원을 준비하는 학생·학부모와 상담 교사를 위한 안내 자료",
+    "tags": ["2027","정시","정시모집","대입"],
+    "aliases": ["2027학년도 정시 가이드","정시가이드","정시 지원","2027-jeongsi-guide"],
+    "featured": false,
+    "isNew": true,
+    "updatedAt": "2026-12",
+    "updated": "2026-12-12",
+    "audience": ["teacher","student","parent"],
+    "cohort": ["2027"],
+    "status": "active",
+    "links": [{"label":"바로가기","url":"https://mathlhk15-glitch.github.io/2027-jeongsi-guide/","platform":"html"}]
+  },
+  {
     "id": "2027-csat-data-center",
     "icon": "🛰️",
     "title": "2027 수능 데이터센터 — 내 점수 전국 위치",
