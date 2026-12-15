@@ -1595,6 +1595,25 @@ const resources = [
     "links": [{"label":"바로가기","url":"https://mathlhk15-glitch.github.io/2028-course-guide/","platform":"html"}]
   },
   {
+    "id": "gyeongil-research",
+    "icon": "🔬",
+    "title": "경일 탐구연구소",
+    "section": "inquiry-research",
+    "group": "platform",
+    "order": 0,
+    "description": "창원과 학교생활에서 탐구 주제를 찾고 가설부터 결과 분석까지 기록합니다. 상세 탐구 24개와 확장 주제 36개, 교사용 지도 자료를 제공합니다.",
+    "tags": ["교과탐구","진로탐구","지역탐구","심화탐구","수행평가","세특","탐구기록지"],
+    "aliases": ["경일탐구연구소","경일 탐구 연구소","탐구 노선도","창원 지역 탐구","가설 조립기","gyeongil-research"],
+    "featured": false,
+    "isNew": true,
+    "updatedAt": "2026-12",
+    "updated": "2026-12-15",
+    "audience": ["student","teacher","parent"],
+    "cohort": [],
+    "status": "active",
+    "links": [{"label":"바로가기","url":"https://mathlhk15-glitch.github.io/gyeongil-research/","platform":"html"}]
+  },
+  {
     "id": "gyeongil-growth-hub",
     "icon": "🌱",
     "title": "경일 진로·탐구 성장 허브",
