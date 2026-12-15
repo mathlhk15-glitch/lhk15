@@ -3499,6 +3499,25 @@ const resources = [
     "links": [{"label":"바로가기","url":"breakfast_soup.html","platform":"html"}]
   },
   {
+    "id": "retire-compass",
+    "icon": "🧭",
+    "title": "사학연금 퇴직설계 리포트",
+    "section": "personal",
+    "group": "family",
+    "order": 2,
+    "description": "명예퇴직과 정년퇴직 시점별 연금·퇴직수당·교직원공제회 수령액을 비교하고 세금과 건강보험료를 뺀 월 생활비를 계산합니다.",
+    "tags": ["사학연금","교직원공제회","명예퇴직","정년퇴직","퇴직수당","건강보험료","은퇴설계"],
+    "aliases": ["retire-compass","퇴직 나침반","명퇴 계산기","노후 준비","퇴직설계"],
+    "featured": false,
+    "isNew": true,
+    "updatedAt": "2026-12",
+    "updated": "2026-12-15",
+    "audience": ["personal"],
+    "cohort": [],
+    "status": "active",
+    "links": [{"label":"바로가기","url":"https://mathlhk15-glitch.github.io/retire-compass/","platform":"html"}]
+  },
+  {
     "id": "hidden-money",
     "icon": "💰",
     "title": "숨은 돈 보관소 — 환급금·지원금 찾기",
