@@ -3284,6 +3284,24 @@ const resources = [
     "links": [{"label":"바로가기","url":"https://mathlhk15-glitch.github.io/benz-e200/","platform":"html"}]
   },
   {
+    "id": "p31i-guide",
+    "icon": "🎧",
+    "title": "P31i 이어폰 쉬운 설명서",
+    "section": "personal",
+    "group": "digital",
+    "description": "하고 싶은 것을 누르면 어디를 몇 번 누를지 바로 보이는 설명서 — 조작·연결·충전·AI 번역·문제 해결",
+    "tags": ["이어폰","사운드코어","블루투스","사용설명서","노이즈캔슬링","페어링","초기화","AI번역"],
+    "aliases": ["P31i","R60i NC","soundcore","앤커","Anker","이어버드","무선이어폰","이어폰 설명서"],
+    "featured": false,
+    "isNew": true,
+    "updatedAt": "2026-12",
+    "updated": "2026-12-22",
+    "audience": ["personal"],
+    "cohort": [],
+    "status": "active",
+    "links": [{"label":"바로가기","url":"https://mathlhk15-glitch.github.io/P31i/","platform":"html"}]
+  },
+  {
     "id": "computer-cleanup-guide",
     "icon": "🧹",
     "title": "내 컴퓨터 청소 대작전 — 초보자 실습 가이드",
