@@ -3319,6 +3319,25 @@ const resources = [
     "links": [{"label":"바로가기","url":"https://mathlhk15-glitch.github.io/computer-cleanup-guide/","platform":"html"}]
   },
   {
+    "id": "senior-strength-coach",
+    "icon": "💪",
+    "title": "하체 근력 코트 — 집에서 하는 다섯 동작",
+    "section": "personal",
+    "group": "health",
+    "order": 1,
+    "description": "60대부터 시작하는 근감소증 예방 운동. 영상을 손으로 천천히 돌려 보고 음성 박자에 맞춰 따라 하기, 쉬운 대체 동작, 4주 계획, 다리 힘 자가 점검과 주간 기록",
+    "tags": ["근감소증","근력운동","하체운동","엉덩이","허벅지","홈트","60대","시니어","운동 영상","음성 코치","단백질","자가 점검","건강"],
+    "aliases": ["senior-strength-coach","하체 근력 운동","시니어 근력 코치","근감소증 예방 운동","다리 운동"],
+    "featured": false,
+    "isNew": true,
+    "updatedAt": "2026-12",
+    "updated": "2026-12-25",
+    "audience": ["personal"],
+    "cohort": [],
+    "status": "active",
+    "links": [{"label":"바로가기","url":"https://mathlhk15-glitch.github.io/senior-strength-coach/","platform":"html"}]
+  },
+  {
     "id": "daily-health-guid",
     "icon": "💪",
     "title": "피부·건강 가이드 — 매일 실천 루틴",
