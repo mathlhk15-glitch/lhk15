@@ -2368,6 +2368,25 @@ const resources = [
     "links": [{"label":"바로가기","url":"https://mathlhk15-glitch.github.io/internet-playground-36/","platform":"html"}]
   },
   {
+    "id": "korea-manufacturing-future",
+    "icon": "🚢",
+    "title": "한국은 어떻게 제조업 강국이 되었을까? — 배 한 척으로 읽는 산업 이야기",
+    "section": "study",
+    "group": "study",
+    "order": 3,
+    "description": "철·반도체·외환위기·세계시장·공급망·AI 전력·창원까지 일곱 공정의 퀴즈를 풀며 배를 완성하는 읽기 자료. 10대 산업, 전공별 탐구 질문, 팩트체크 14가지 수록",
+    "tags": ["제조업","산업","경제","반도체","조선","전력","공급망","창원","공학계열","탐구 주제","팩트체크","퀴즈","교양"],
+    "aliases": ["한국 제조업의 성장과 미래 산업전략","한국 제조업","제조업 강국","미래 산업","korea-manufacturing-future"],
+    "featured": false,
+    "isNew": true,
+    "updatedAt": "2026-12",
+    "updated": "2026-12-27",
+    "audience": ["student", "parent", "teacher"],
+    "cohort": [],
+    "status": "active",
+    "links": [{"label":"바로가기","url":"https://mathlhk15-glitch.github.io/korea-manufacturing-future/","platform":"html"}]
+  },
+  {
     "id": "korea-independence-movement",
     "icon": "🇰🇷",
     "title": "한국의 광복은 왜 독립운동의 결과라고 배우는가",
