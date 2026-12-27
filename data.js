@@ -1158,6 +1158,26 @@ const resources = [
     "links": [{"label":"바로가기","url":"https://park-sanggeun-all.github.io/modu-baechipyo-2027/","platform":"html"}]
   },
   {
+    "id": "ipsihogu-jungsi-compare",
+    "icon": "⚖️",
+    "title": "2027 정시 학과 비교 계산기 — 입시호구탈출",
+    "section": "admission-support",
+    "group": "jeongsi",
+    "order": 5,
+    "description": "같은 대학·같은 모집군의 두 학과를 모집인원·경쟁률·예상컷·3개년 입결·충원율로 나란히 비교 (외부 제작 · 참고용, 합격 확률 계산 아님)",
+    "tags": ["2027","정시","학과비교","경쟁률","충원율","입결","예상컷","외부 제작"],
+    "by": "입시호구탈출",
+    "aliases": ["입시호구","입시호구탈출","ipsihogu","정시 학과 비교","정시 비교표","실질경쟁률"],
+    "featured": false,
+    "isNew": true,
+    "updatedAt": "2026-12",
+    "updated": "2026-12-27",
+    "audience": ["student","parent","teacher"],
+    "cohort": ["2027"],
+    "status": "active",
+    "links": [{"label":"바로가기","url":"https://ipsihogu.com/jungsi-preview/","platform":"html"}]
+  },
+  {
     "id": "2027-susi-rate",
     "icon": "📊",
     "title": "2027 수시 경쟁률 분석·지원전략 도우미",
