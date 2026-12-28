@@ -2477,6 +2477,25 @@ const resources = [
     "links": [{"label":"바로가기","url":"https://mathlhk15-glitch.github.io/fire/","platform":"html"}]
   },
   {
+    "id": "school-law-guide",
+    "icon": "⚖️",
+    "title": "학교 판례 사전 — 학교폭력 사안 처리·서식·판례",
+    "section": "staff-training",
+    "group": "dorm",
+    "order": 3,
+    "description": "학교폭력 상황별 처리 순서, 기한 계산, 경남 서식 번호, 결재 전 점검표, 학부모 안내 문구와 판례 178건",
+    "tags": ["학교폭력","판례","사안처리","서식","전담기구","심의위원회","자체해결","맞신고","교권","결재","학부모 문구"],
+    "aliases": ["학폭","학교 판례 사전","학폭 판례","오인신고","조사관 거부","타교 사안","출석 인정","CCTV 열람","교감 업무","school-law-guide"],
+    "featured": false,
+    "isNew": true,
+    "updatedAt": "2026-12",
+    "updated": "2026-12-28",
+    "audience": ["teacher"],
+    "cohort": [],
+    "status": "active",
+    "links": [{"label":"바로가기","url":"https://mathlhk15-glitch.github.io/school-law-guide/","platform":"html"}]
+  },
+  {
     "id": "staff-training",
     "icon": "🏫",
     "title": "창원경일고등학교 교직원 연수 포털",
