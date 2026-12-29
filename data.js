@@ -1,7 +1,7 @@
 // 창원경일고 진로진학 상담 워크스테이션 — 자료실 데이터
 // 2026-11-16 개편: 대상(audience)·학년도(cohort)·상태(status)·관련 묶음(parent)·별칭(aliases)·수정일(updated) 추가
 // 2026-10-29 재분류: 함께 쓰는 도구끼리 같은 분류·소묶음(group)에 모음
-// 2026-12-29 '설치 없이 쓰는 무료 사이트'(web-tools) 분류 신설, 외부 사이트 18곳 추가
+// 2026-12-29 '설치 없이 쓰는 무료 사이트'(web-tools) 분류 신설, 외부 사이트 18곳과 무료 공구벽 추가
 // 2026-11-09 수능·학습자료: '수능 직전 과목별 파이널' 소묶음 신설(한국사·국어 추가)
 //
 // ★ 카드 추가/수정은 아래 resources 배열만 편집하세요
@@ -125,6 +125,7 @@ const SECTIONS = {
     "label": "🧰 설치 없이 쓰는 무료 사이트",
     "desc": "문서 다듬기, 수업 활동, 통계·논문·진학 조사, 사진·글꼴, 파일 안전 확인용 외부 사이트 18곳",
     "groups": [
+      {"id":"hub","label":"한눈에 보기"},
       {"id":"doc","label":"문서·글쓰기"},
       {"id":"class","label":"수업·활동"},
       {"id":"search","label":"조사·진학"},
@@ -2950,6 +2951,25 @@ const resources = [
     "cohort": [],
     "status": "active",
     "links": [{"label":"GitHub 바로가기","url":"https://github.com/storytold/designcraft","platform":"github"}]
+  },
+  {
+    "id": "free-tool-wall",
+    "icon": "🧰",
+    "title": "무료 공구벽 — 프로그램 30개 + 사이트 18곳",
+    "section": "web-tools",
+    "group": "hub",
+    "order": 1,
+    "description": "할 일을 고르면 맞는 무료 도구와 첫 사용법을 안내",
+    "tags": ["무료 프로그램","업무 도구","PDF","영상 편집","설치 안내"],
+    "aliases": ["무료 프로그램 30선","무료프로그램 실용가이드","free-tool-wall","공구벽"],
+    "featured": false,
+    "isNew": true,
+    "updatedAt": "2026-12",
+    "updated": "2026-12-29",
+    "audience": ["teacher","student","parent"],
+    "cohort": [],
+    "status": "active",
+    "links": [{"label":"바로가기","url":"https://mathlhk15-glitch.github.io/free-tool-wall/","platform":"html"}]
   },
   {
     "id": "nara-speller",
