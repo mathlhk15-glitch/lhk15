@@ -58,6 +58,7 @@ const SECTIONS = {
     "label": "🔎 진로·학과·직업 탐색",
     "desc": "자기이해 검사와 학과·직업·취업 정보",
     "groups": [
+      {"id":"choice","label":"대학 선택·전과"},
       {"id":"guide","label":"진로·진학 통합 길잡이"},
       {"id":"test","label":"검사·자기이해"},
       {"id":"major","label":"학과·직업 정보"}
@@ -157,6 +158,100 @@ const SECTIONS = {
 };
 
 const resources = [
+  {
+    "id": "college-choice-2027",
+    "icon": "🎓",
+    "title": "둘 다 붙었다면 — 동시합격 대학 선택",
+    "section": "career-explore",
+    "group": "choice",
+    "order": 1,
+    "description": "합격한 두 곳의 전공 수업과 비용을 비교하고, 24가지 학과 비교 사례로 선택 기준을 정해 보세요.",
+    "tags": [
+      "동시합격",
+      "대학선택",
+      "학과비교",
+      "수시",
+      "정시",
+      "등록",
+      "2027"
+    ],
+    "aliases": [
+      "복수합격",
+      "동시 합격",
+      "대학 비교",
+      "추가합격",
+      "등록금",
+      "대학 선택",
+      "college-choice-2027"
+    ],
+    "featured": false,
+    "isNew": true,
+    "updatedAt": "2026-12",
+    "updated": "2026-12-30",
+    "audience": [
+      "teacher",
+      "student",
+      "parent"
+    ],
+    "cohort": [
+      "2027",
+      "2028"
+    ],
+    "status": "active",
+    "links": [
+      {
+        "label": "바로가기",
+        "url": "https://mathlhk15-glitch.github.io/college-choice-2027/",
+        "platform": "html"
+      }
+    ]
+  },
+  {
+    "id": "major-change-guide-2027",
+    "icon": "🚪",
+    "title": "전과, 문은 두 개다 — 23개 대학 전과 길잡이",
+    "section": "career-explore",
+    "group": "choice",
+    "order": 2,
+    "description": "지원 전 현재 학과의 전출 조건과 희망 학과의 전입 제한을 확인하고 복수전공과 비교해 보세요.",
+    "tags": [
+      "전과",
+      "전출",
+      "전입",
+      "복수전공",
+      "자유전공",
+      "2027"
+    ],
+    "aliases": [
+      "학과 변경",
+      "전공 변경",
+      "전과 조건",
+      "부전공",
+      "무전공",
+      "major-change-guide-2027"
+    ],
+    "featured": false,
+    "isNew": true,
+    "updatedAt": "2026-12",
+    "updated": "2026-12-30",
+    "audience": [
+      "teacher",
+      "student",
+      "parent"
+    ],
+    "cohort": [
+      "2027",
+      "2028"
+    ],
+    "status": "active",
+    "links": [
+      {
+        "label": "바로가기",
+        "url": "https://mathlhk15-glitch.github.io/major-change-guide-2027/",
+        "platform": "html"
+      }
+    ]
+  },
   {
     "id": "imhogo-2026-01-yoondh",
     "icon": "🧑‍🎓",
