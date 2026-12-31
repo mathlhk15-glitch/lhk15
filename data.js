@@ -3707,6 +3707,24 @@ const resources = [
     "links": [{"label":"바로가기","url":"https://mathlhk15-glitch.github.io/good-writing","platform":"html"}]
   },
   {
+    "id": "life-stories-365",
+    "icon": "🌅",
+    "title": "처음과 끝, 그리고 그 사이 — 아침을 여는 인생 이야기",
+    "section": "personal",
+    "group": "culture",
+    "description": "하루 한 편, 그림과 함께 읽는 짧은 인생 이야기. 오늘의 이야기·마음으로 고르기·제목과 본문 검색·읽은 표시 제공",
+    "tags": ["인생 이야기","좋은 글","감동","교훈","아침 글","하루 한 편","삽화","지인 공유"],
+    "aliases": ["life-stories-365","이야기 40편","AI들의 이야기","인생 이야기 365","아침을 여는 인생 이야기","처음과 끝"],
+    "featured": false,
+    "isNew": true,
+    "updatedAt": "2026-12",
+    "updated": "2026-12-31",
+    "audience": ["personal"],
+    "cohort": [],
+    "status": "active",
+    "links": [{"label":"바로가기","url":"https://mathlhk15-glitch.github.io/life-stories-365/","platform":"html"}]
+  },
+  {
     "id": "life-quotes",
     "icon": "💬",
     "title": "살면서 봤던 명언 중에 진짜 최고다",
