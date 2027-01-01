@@ -3707,6 +3707,24 @@ const resources = [
     "links": [{"label":"바로가기","url":"https://mathlhk15-glitch.github.io/good-writing","platform":"html"}]
   },
   {
+    "id": "life-wisdom-365",
+    "icon": "🗄️",
+    "title": "살다 보면 꼭 필요한 인생의 지혜 160가지",
+    "section": "personal",
+    "group": "culture",
+    "description": "마음·관계·공부·돈 관리 등 16개 서랍에서 상황에 맞는 글 세 장을 골라 읽고, 루틴 30가지와 인생 조언 17가지를 살펴보세요.",
+    "tags": ["인생의 지혜","생활 습관","좋은 글","마음 관리","갓생 루틴","인간관계","자기계발"],
+    "aliases": ["life-wisdom-365","인생의 지혜 365","살다 보면 꼭 필요한 160가지","인생 조언","생활 서랍","오늘의 한 장","정신 건강"],
+    "featured": false,
+    "isNew": true,
+    "updatedAt": "2027-01",
+    "updated": "2027-01-01",
+    "audience": ["personal"],
+    "cohort": [],
+    "status": "active",
+    "links": [{"label":"바로가기","url":"https://mathlhk15-glitch.github.io/life-wisdom-365/","platform":"html"}]
+  },
+  {
     "id": "life-stories-365",
     "icon": "🌅",
     "title": "처음과 끝, 그리고 그 사이 — 아침을 여는 인생 이야기",
