@@ -92,8 +92,9 @@ const SECTIONS = {
   },
   "study": {
     "label": "📚 수능·학습자료",
-    "desc": "수능 직전 과목별 파이널 → 수험전략·작품 학습 → 공부법·교양",
+    "desc": "영어 어휘 → 수능 직전 과목별 파이널 → 수험전략·작품 학습 → 공부법·교양",
     "groups": [
+      {"id":"voca","label":"영어 어휘"},
       {"id":"final","label":"수능 직전 과목별 파이널"},
       {"id":"csat","label":"수험전략·작품 학습"},
       {"id":"study","label":"공부법·교양"}
@@ -2291,6 +2292,25 @@ const resources = [
     "cohort": [],
     "status": "active",
     "links": [{"label":"GPTs로 열기","url":"https://chatgpt.com/g/g-69dc98128764819197bf1ddbc92b4e47-saenggibu-giban-myeonjeob-jaryo-saengseong","platform":"gpt"},{"label":"Gemini로 열기","url":"https://gemini.google.com/gem/1GMiZ4pV5Rbmoc2s3puoYkJiI_OT53bRh?usp=sharing","platform":"gemini"}]
+  },
+  {
+    "id": "ki-voca-master",
+    "icon": "🌠",
+    "title": "경일 VOCA MASTER — 고2 모의고사 영어 단어",
+    "section": "study",
+    "group": "voca",
+    "order": 1,
+    "description": "고2 모의고사 기출 정리 자료와 보충 어휘를 합쳐 1,660개. 매일 5문제로 별자리를 완성하고 틀린 단어를 다시 풀어 보세요.",
+    "tags": ["영어","영단어","고2","모의고사","기출","어휘","전국연합학력평가","오답 복습"],
+    "aliases": ["보카","경일보카","단어장","영어단어","학평","별자리","ki-voca-master","단어 게임"],
+    "featured": false,
+    "isNew": true,
+    "updatedAt": "2027-01",
+    "updated": "2027-01-02",
+    "audience": ["student","parent","teacher"],
+    "cohort": [],
+    "status": "active",
+    "links": [{"label":"오늘의 5문제 풀기","url":"https://mathlhk15-glitch.github.io/ki-voca-master/","platform":"html"}]
   },
   {
     "id": "final-2027-history",
