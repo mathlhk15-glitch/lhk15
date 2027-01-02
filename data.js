@@ -2457,6 +2457,55 @@ const resources = [
     "links": [{"label":"바로가기","url":"https://mathlhk15-glitch.github.io/free_learning_economy_hub/","platform":"html"}]
   },
   {
+    "id": "knowledge-videos",
+    "icon": "🎬",
+    "title": "호기심 상영관 · 영상으로 보는 생활 속 과학 84편",
+    "section": "study",
+    "group": "study",
+    "order": 4,
+    "description": "온돌부터 우주망원경까지, 익숙한 물건의 속을 들여다보는 유튜브 영상 84편. 8개 주제별 탐색, 검색, 랜덤 추천, 즐겨찾기와 시청 기록",
+    "tags": [
+      "교양",
+      "과학",
+      "유튜브",
+      "영상",
+      "상식",
+      "발명",
+      "건축",
+      "역사",
+      "자동차",
+      "우주"
+    ],
+    "aliases": [
+      "지식여행",
+      "쇼츠",
+      "동영상",
+      "온돌",
+      "이런거지",
+      "첨성대",
+      "엘리베이터",
+      "3D"
+    ],
+    "featured": false,
+    "isNew": true,
+    "updatedAt": "2027-01",
+    "updated": "2027-01-02",
+    "audience": [
+      "student",
+      "parent",
+      "teacher"
+    ],
+    "cohort": [],
+    "status": "active",
+    "links": [
+      {
+        "label": "영상 보기",
+        "url": "knowledge-videos.html",
+        "platform": "html"
+      }
+    ]
+  },
+  {
     "id": "internet-playground-36",
     "icon": "🌌",
     "title": "나만의 지구 여행 — 유튜브 말고, 인터넷 놀이터 135",
