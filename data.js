@@ -3897,6 +3897,25 @@ const resources = [
     "links": [{"label":"바로가기","url":"https://mathlhk15-glitch.github.io/eye-health/","platform":"html"}]
   },
   {
+    "id": "my-garage",
+    "icon": "🚙",
+    "title": "우리집 차고 — BMW 530i·벤츠 E200 정비 관리",
+    "section": "personal",
+    "group": "car",
+    "order": 1,
+    "description": "두 차량의 주행거리와 정비비를 함께 기록하고 소모품 교환 시기를 구글 캘린더로 확인하는 웹앱 설치 안내와 체험판",
+    "tags": ["자동차","차량관리","정비","BMW","530i","벤츠","E200","소모품","엔진오일","차계부","구글 캘린더"],
+    "aliases": ["Garage","MY GARAGE","우리집차고","차량 유지비"],
+    "featured": false,
+    "isNew": true,
+    "updatedAt": "2027-01",
+    "updated": "2027-01-02",
+    "audience": ["personal"],
+    "cohort": [],
+    "status": "active",
+    "links": [{"label":"바로가기","url":"https://mathlhk15-glitch.github.io/Garage/","platform":"html"}]
+  },
+  {
     "id": "benz-e200-guide",
     "icon": "🚘",
     "title": "벤츠 E200 익스클루시브 — 실전 사용·관리 가이드",
