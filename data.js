@@ -3476,6 +3476,24 @@ const resources = [
     "links": [{"label":"바로가기","url":"https://www.virustotal.com/","platform":"web"}]
   },
   {
+    "id": "korea-travel-atlas",
+    "icon": "🗺️",
+    "title": "전국 여행지도 도서관",
+    "section": "personal",
+    "group": "travel",
+    "description": "전국 160곳의 공식 관광지도·책자 링크, 창원 출발 목적지 뽑기, 조건별 여행지 찾기, 다녀온 곳 색칠 지도와 여행 기록",
+    "tags": ["여행","국내여행","관광지도","관광안내지도","리플릿","온천","사찰","걷기","별 보기","당일여행","여행 기록","청도","경남"],
+    "aliases": ["전국 관광지도 서랍","관광지도 모음","관광안내지도","여행지도","korea-travel-atlas"],
+    "featured": false,
+    "isNew": true,
+    "updatedAt": "2027-01",
+    "updated": "2027-01-02",
+    "audience": ["personal"],
+    "cohort": [],
+    "status": "active",
+    "links": [{"label":"바로가기","url":"https://mathlhk15-glitch.github.io/korea-travel-atlas/","platform":"html"}]
+  },
+  {
     "id": "2027-danang-package-trip",
     "icon": "✈️",
     "title": "2027 다낭·호이안 패키지 여행 가이드",
